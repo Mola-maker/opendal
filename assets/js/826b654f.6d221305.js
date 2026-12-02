@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkopendal_website=self.webpackChunkopendal_website||[]).push([["24665"],{15611(e){e.exports=JSON.parse('{"metadata":{"permalink":"/opendal/blog","page":1,"postsPerPage":10,"totalPages":2,"totalCount":11,"nextPage":"/opendal/blog/page/2","blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
